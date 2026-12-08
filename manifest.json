@@ -1,15 +1,15 @@
 {
-  "git_tag": "v0.1.16",
+  "git_tag": "v0.1.18",
   "sdk_images": [
-    {"openwrt": "25.12.5", "target": "armsr-armv8", "image": "ghcr.io/openwrt/sdk:armsr-armv8-25.12.5", "digest": "ghcr.io/openwrt/sdk@sha256:d7759c08b2c0b0ffe57719bd8a293543708cbc27b18941478ebeae04c42986ed"},
+    {"openwrt": "25.12.5", "target": "armsr-armv8", "image": "ghcr.io/openwrt/sdk:armsr-armv8-25.12.5", "digest": "ghcr.io/openwrt/sdk@sha256:2f787eb8673ca6bd5b408154486590ad60770f3ac4e8a85de929cf3f76dbe24d"},
     {"openwrt": "24.10.8", "target": "armsr-armv8", "image": "ghcr.io/openwrt/sdk:armsr-armv8-24.10.8", "digest": "ghcr.io/openwrt/sdk@sha256:6e63408098ef89036bd7a49ff70101279affc4db212931a8d528b197f7a48681"},
-    {"openwrt": "25.12.5", "target": "x86-64", "image": "ghcr.io/openwrt/sdk:x86-64-25.12.5", "digest": "ghcr.io/openwrt/sdk@sha256:c8a248ce2411962a89f227db444bf5cea022829b049e6326c7d1032d9762982a"},
+    {"openwrt": "25.12.5", "target": "x86-64", "image": "ghcr.io/openwrt/sdk:x86-64-25.12.5", "digest": "ghcr.io/openwrt/sdk@sha256:e916b7cc555890bdc4725c926e139b888294f0c8f56561b88d8da3a6348616a2"},
     {"openwrt": "24.10.8", "target": "x86-64", "image": "ghcr.io/openwrt/sdk:x86-64-24.10.8", "digest": "ghcr.io/openwrt/sdk@sha256:b28d5e4087dbd3f815a8bf5440a11e54e6bbd3d7400c3729d872e7940a4a77c1"}
   ],
   "packages": [
-    {"openwrt": "24.10", "file": "luci-app-usrmanage_0.1.16-r1_all.ipk", "sha256": "c6bd91ecc38a8a198452b6110472f059295d540f7dc4563eb9196ebecd2f18cc"},
-    {"openwrt": "24.10", "file": "usrmanage_0.1.16-r1_all.ipk", "sha256": "cdfcd1a784bab457bcbbf0e3b3347705fd684e7e26fd98d50b2cc391a1a3c47f"},
-    {"openwrt": "25.12", "file": "luci-app-usrmanage-0.1.16-r1.apk", "sha256": "980ba567fc9c1a1569b7040ea4454866dfeb769003b047e29e1cdd2ca294d954"},
-    {"openwrt": "25.12", "file": "usrmanage-0.1.16-r1.apk", "sha256": "12f98825d864f13bb8bf24cf77c1a3f24b55e84e2dc0b019a5eaa98e428eb9ca"}
+    {"openwrt": "24.10", "file": "luci-app-usrmanage_0.1.18-r1_all.ipk", "sha256": "29d5ad020bab5432a22582eaade868328217d79c6a1ccf3df6bd41f8fcfd327a"},
+    {"openwrt": "24.10", "file": "usrmanage_0.1.18-r1_all.ipk", "sha256": "0cef710e92626e6fabfced7389e98c7e22582a9f2693dbd27760941551bd4ce7"},
+    {"openwrt": "25.12", "file": "luci-app-usrmanage-0.1.18-r1.apk", "sha256": "84bd4dd9d8f4f2c2a428a96341823b72cedddf8fcb2b9e76cfedec634741e60d"},
+    {"openwrt": "25.12", "file": "usrmanage-0.1.18-r1.apk", "sha256": "12d6d3b7be677c48aa37e19b49a42b4db87401fd3a9cddc79042dec9cc290164"}
   ]
 }
